@@ -1,3 +1,6 @@
+https://blog.csdn.net/qq_36329973/article/details/105868413
+
+
 distributed XGBoost 
 At the beginning of the design of XGBoost, a distributed implementation was considered. One of the most important problems of the tree model is the determination of the split point. In a stand-alone environment, XGBoost loads all the data into the memory. The features have been sorted according to the value. An algorithm called "exact greedy algorithm" is used, and the linear scan is performed. , You can quickly find the best split point; but in a distributed environment, data is distributed across nodes. In this case, it is not easy to find the best split point. XGBoost provides an approximate algorithm to To solve this problem, the core of the approximation algorithm is to provide a set of candidate segmentation points according to the distribution of features. As for how to ensure the validity and theoretical completeness of the candidate segmentation set, it is beyond the scope of this article. Interested readers can refer to Literature [2].
 
