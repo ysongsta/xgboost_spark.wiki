@@ -811,6 +811,8 @@ XGBoost+LR结合的思想源于facebook的研究论文[5],使用树模型来做�
 3、通过在LR层组合不同的特征来源，方便的做到“刻画”和“泛化”的结合，类似于deep and wide这样的思想
 
 4、LR本身的优势，适合大规模并行，online learning算法成熟等等。。。
-————————————————
-版权声明：本文为CSDN博主「积极向上的墨鱼仔」的原创文章，遵循CC 4.0 BY-SA版权协议，转载请附上原文出处链接及本声明。
-原文链接：https://blog.csdn.net/zwqjoy/article/details/86608214
+
+What is Sparkling Water?
+Sparkling Water allows users to combine the fast, scalable machine learning algorithms of H2O with the capabilities of Spark. With Sparkling Water, users can drive computation from Scala/R/Python and utilize the H2O Flow UI, providing an ideal machine learning platform for application developers.
+
+https://docs.h2o.ai/h2o/latest-stable/h2o-docs/faq/sparkling-water.html#:~:text=compared%20with%20H2O%3F-,%C2%B6,H2O%20(or%20vice%20versa).
